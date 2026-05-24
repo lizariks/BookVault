@@ -1,0 +1,11 @@
+C:\Users\liza\RiderProjects\BookVault\BookVault.Domain\bin\Debug\net8.0\BookVault.Domain.deps.json
+C:\Users\liza\RiderProjects\BookVault\BookVault.Domain\bin\Debug\net8.0\BookVault.Domain.dll
+C:\Users\liza\RiderProjects\BookVault\BookVault.Domain\bin\Debug\net8.0\BookVault.Domain.pdb
+C:\Users\liza\RiderProjects\BookVault\BookVault.Domain\obj\Debug\net8.0\BookVault.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\liza\RiderProjects\BookVault\BookVault.Domain\obj\Debug\net8.0\BookVault.Domain.AssemblyInfoInputs.cache
+C:\Users\liza\RiderProjects\BookVault\BookVault.Domain\obj\Debug\net8.0\BookVault.Domain.AssemblyInfo.cs
+C:\Users\liza\RiderProjects\BookVault\BookVault.Domain\obj\Debug\net8.0\BookVault.Domain.csproj.CoreCompileInputs.cache
+C:\Users\liza\RiderProjects\BookVault\BookVault.Domain\obj\Debug\net8.0\BookVault.Domain.dll
+C:\Users\liza\RiderProjects\BookVault\BookVault.Domain\obj\Debug\net8.0\refint\BookVault.Domain.dll
+C:\Users\liza\RiderProjects\BookVault\BookVault.Domain\obj\Debug\net8.0\BookVault.Domain.pdb
+C:\Users\liza\RiderProjects\BookVault\BookVault.Domain\obj\Debug\net8.0\ref\BookVault.Domain.dll

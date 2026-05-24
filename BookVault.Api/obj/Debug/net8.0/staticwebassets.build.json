@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "3sN2y0UJC4r+ZEqoB+Srr9HYQixyDDNMpexWErCwir4=",
+  "Source": "BookVault.Api",
+  "BasePath": "_content/BookVault.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
